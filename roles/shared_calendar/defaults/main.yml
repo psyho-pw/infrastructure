@@ -18,5 +18,6 @@ shared_calendar_db_name: "shared_calendar"
 # shared_calendar_db_user / shared_calendar_db_password
 # shared_calendar_csrf_secret
 # shared_calendar_vapid_public_key / shared_calendar_vapid_private_key
+# shared_calendar_holiday_service_key                      (공공데이터포털 특일정보, Decoding 형식)
 # shared_calendar_ghcr_user / shared_calendar_ghcr_token   (read:packages PAT)
 # shared_calendar_deploy_pubkey                            (CI 배포 키 공개키)
